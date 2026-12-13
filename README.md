@@ -1,15 +1,15 @@
 <!-- ====================== HEADER ====================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=210&section=header&text=Shivani%20Pandey&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Generative%20AI%20%C2%B7%20Agentic%20Systems&descAlignY=58&descSize=18&descAlignX=50" width="100%" alt="Shivani Pandey — AI/ML Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=210&section=header&text=Shivani%20Tripathi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Generative%20AI%20%C2%B7%20Agentic%20Systems&descAlignY=58&descSize=18&descAlignX=50" width="100%" alt="Shivani Tripathi — AI/ML Engineer" />
 
 <a href="https://github.com/shivanitripathi-ai"><img src="https://komarev.com/ghpvc/?username=shivanitripathi-ai&label=Profile%20views&color=6366F1&style=flat" alt="Profile views" /></a>
 
 <a href="https://github.com/shivanitripathi-ai">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=6366F1&center=true&vCenter=true&width=820&lines=AI%2FML+Engineer+%40+Tata+Consultancy+Services;Generative+AI+%C2%B7+RAG+Pipelines+%C2%B7+Agentic+Systems;I+build+LLM+systems+that+ship+%E2%80%94+and+stay+safe." alt="Shivani Pandey — AI/ML Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=6366F1&center=true&vCenter=true&width=820&lines=Senior+Software+Design+Engineer+%40+WinWire;Generative+AI+%C2%B7+RAG+Pipelines+%C2%B7+Agentic+Systems;I+build+LLM+systems+that+ship+%E2%80%94+and+stay+safe." alt="Shivani Tripathi — AI/ML Engineer" />
 </a>
 
-I build production-grade **Generative AI, RAG pipelines, and agentic AI systems** — from data ingestion and orchestration to deployment and monitoring. **5+ years** in AI & ML, currently engineering enterprise AI at **Tata Consultancy Services** (Siemens Energy, Germany), where I designed a supervised multi-agent system with risk, compliance, and auditability built in.
+I build production-grade **Generative AI, RAG pipelines, and agentic AI systems** — from data ingestion and orchestration to deployment and monitoring. **Senior Software Design Engineer at WinWire**, with **5+ years** in AI & ML — previously engineering enterprise AI at **Tata Consultancy Services** (Siemens Energy, Germany), where I designed a supervised multi-agent system with risk, compliance, and auditability built in.
 
 <a href="mailto:shivanip4595@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/shivanitripathi-ai?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1a1a2e?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
